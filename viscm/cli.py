@@ -27,7 +27,7 @@ def cli():
         "colormap",
         metavar="COLORMAP",
         default=None,
-        help="A .json file saved from the editor, a .py file containing"
+        help="A .jscm file saved from the editor, a .py file containing"
         " a global named `test_cm`, or the name of a matplotlib builtin"
         " colormap",
         nargs="?",

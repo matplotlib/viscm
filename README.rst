@@ -51,6 +51,22 @@ resulting visualizations and use the editor tool `on this website
 <https://bids.github.io/colormap/>`_.
 
 
+Saving and reopening a colormap
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+In the editor, choose **File > Save** and keep the ``.jscm`` extension.
+The file stores the colormap and its editing parameters as JSON.
+For example, if you saved ``sunset.jscm`` in the current directory,
+reopen it in the editor or inspect it in the viewer with::
+
+  $ viscm edit sunset.jscm
+  $ viscm view sunset.jscm
+
+To try both commands without creating a file, run them from the
+repository root with ``viscm/examples/sample_linear.jscm`` in place
+of ``sunset.jscm``.
+
+
 Reproducing viridis
 ^^^^^^^^^^^^^^^^^^^
 
